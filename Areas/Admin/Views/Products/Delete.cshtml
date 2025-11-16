@@ -1,0 +1,32 @@
+﻿@model _24dh111896_Nike.Models.Product
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="bg-success">XÓA SẢN PHẨM</h2>
+
+<h4 class="alert-danger">Bạn thực sự muốn xóa sản phẩm này à?</h4>
+@Html.Partial("PVProductInfo", Model)
+
+@using (Html.BeginForm("Delete", "Products", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.ProductID) @* Bắt buộc cho việc xóa *@
+
+    <div class="row" style="margin-top: 20px;">
+        <div class="col-md-offset-9 col-md-3">
+            <div class="form-actions no-color">
+                <input type="submit" value="Xóa" class="btn btn-danger" />
+                @Html.ActionLink("Quay lại danh sách", "Index", null, new { @class = "btn btn-default" })
+            </div>
+        </div>
+    </div>
+}
+
+
+
+
+
+

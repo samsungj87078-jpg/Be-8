@@ -1,0 +1,60 @@
+﻿@model _24dh111896_Nike.Models.Customer
+
+<div class="row">
+    
+    <div class="col-md-6">
+        <div class="form-group">
+            <label>MÃ KH</label>
+            @Html.TextBoxFor(m => m.Username, new { @class = "form-control", @readonly = "readonly" })
+        </div>
+
+        <div class="form-group">
+            <label>MẬT KHẨU</label>
+            @Html.Password("Password", null, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>ĐỊA CHỈ EMAIL</label>
+            @Html.EditorFor(m => m.CustomerEmail, new { htmlAttributes = new { @class = "form-control" } })
+        </div>
+
+ 
+        <div class="form-group">
+            <label>KÍCH HOẠT?</label><br />
+            <label class="radio-inline">@Html.RadioButton("IsActive", false) Chưa kích hoạt</label>
+            <label class="radio-inline">@Html.RadioButton("IsActive", true) Kích hoạt</label>
+        </div>
+    </div>
+
+
+    <div class="col-md-6">
+        <div class="form-group">
+            <label>HỌ VÀ TÊN</label>
+            @Html.EditorFor(m => m.CustomerName, new { htmlAttributes = new { @class = "form-control" } })
+        </div>
+
+        <div class="form-group">
+            <label>XÁC NHẬN MẬT KHẨU</label>
+            @Html.Password("ConfirmPassword", null, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label>HÌNH ẢNH</label>
+            @Html.TextBox("CustomerImageFile", null, new { @type = "file", @class = "form-control" })
+        </div>
+
+       
+        <div class="form-group">
+            <label>VAI TRÒ</label><br />
+            <label class="radio-inline">@Html.RadioButton("UserRole", "Customer") Khách hàng</label>
+            <label class="radio-inline">@Html.RadioButton("UserRole", "Admin") Nhân viên</label>
+        </div>
+    </div>
+</div>
+
+<div style="margin-top: 20px;">
+   
+    <button type="submit" class="btn btn-primary">Thêm mới</button>
+    <button type="reset" class="btn btn-default">Nhập lại</button>
+    @Html.ActionLink("Danh sách", "Index", null, new { @class = "btn btn-default" })
+</div>

@@ -1,0 +1,24 @@
+﻿@model _24dh111896_Nike.Models.Product
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="bg-success">CHI TIẾT SẢN PHẨM</h2>
+<hr />
+
+@* GỌI PARTIAL VIEW: Hiển thị ảnh và thông tin chi tiết (Giả định PVProductInfo đã được sửa chữa và căn chỉnh 2 cột) *@
+@Html.Partial("PVProductInfo", Model)
+
+<div class="row" style="margin-top: 20px;">
+   
+    <div class="col-md-offset-4 col-md-8">
+        <div class="form-group">
+            @Html.ActionLink("Sửa", "Edit", new { id = Model.ProductID },
+                new { @class = "btn btn-primary" })
+            @Html.ActionLink("Quay lại danh sách", "Index", null,
+                new { @class = "btn btn-default" })
+        </div>
+    </div>
+</div>

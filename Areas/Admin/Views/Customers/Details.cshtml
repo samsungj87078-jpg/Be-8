@@ -1,0 +1,41 @@
+﻿@model _24dh111896_Nike.Models.Customer
+
+@{
+    ViewBag.Title = "Xóa Khách hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="bg-success">XÓA KHÁCH HÀNG</h2>
+<h3 class="alert-danger">Bạn có chắc chắn muốn xóa khách hàng này không?</h3>
+
+<div>
+    <h4 style="margin-top: 20px;">Thông tin chi tiết</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>@Html.DisplayNameFor(model => model.CustomerName)</dt>
+        <dd>@Html.DisplayFor(model => model.CustomerName)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.CustomerPhone)</dt>
+        <dd>@Html.DisplayFor(model => model.CustomerPhone)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.CustomerEmail)</dt>
+        <dd>@Html.DisplayFor(model => model.CustomerEmail)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.CustomerAddress)</dt>
+        <dd>@Html.DisplayFor(model => model.CustomerAddress)</dd>
+
+        <dt>Username</dt> @* Giả định bạn đã sửa lại là Username thay vì Password *@
+        <dd>@Html.DisplayFor(model => model.Username)</dd>
+    </dl>
+
+    @using (Html.BeginForm("Delete", "Customers", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(model => model.CustomerID)
+
+        <div class="form-actions no-color" style="margin-top: 20px;">
+            <input type="submit" value="Xóa" class="btn btn-danger" />
+            @Html.ActionLink("Quay lại danh sách", "Index", null, new { @class = "btn btn-default" })
+        </div>
+    }
+</div>

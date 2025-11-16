@@ -1,0 +1,49 @@
+﻿@model _24dh111896_Nike.Models.ViewModel.HomeProductVM
+@using PagedList.Mvc;
+@using PagedList;
+
+@* LƯU Ý: Bạn NÊN chuyển CSS sang file CustomerHome.css *@
+<link rel="stylesheet" type="text/css" href="~/Content/myStyle/CustomerHome.css" />
+
+@if (Model.NewProducts != null && Model.NewProducts.Any())
+{
+    <section class="container-fluid listProduct">
+        <ul class="list-container">
+            @foreach (var product in Model.NewProducts)
+            {
+                <li class="l-product-item">
+                    <div class="product-image-wrapper">
+                        @* Liên kết đến trang chi tiết sản phẩm *@
+                        <a href="@Url.Action("ProductDetail", "Home", new { id = product.ProductID })">
+                            <img src="@Html.DisplayFor(modelItem => product.ProductImage)" alt="@product.ProductName" />
+                        </a>
+                    </div>
+
+                    <div class="product-info-wrapper">
+                        @* Tên sản phẩm *@
+                        <h5>@Html.DisplayFor(modelItem => product.ProductName)</h5>
+
+                        @* Giá sản phẩm *@
+                        <p class="prodPrice">@Html.DisplayFor(modelItem => product.ProductPrice)</p>
+
+                        @* Số lượng đã bán *@
+                        <p class="prodSale">Đã bán: @Html.DisplayFor(modelItem => product.OrderDetails.Count)</p>
+                    </div>
+                </li>
+            }
+        </ul>
+
+        <div class="pagination-container">
+            @* PagedListPager: Truyền lại tiêu chí tìm kiếm (searchTerm) để duy trì trạng thái *@
+            @Html.PagedListPager(Model.NewProducts, page => Url.Action("Index", new
+            {
+                page,
+                searchTerm = Model.SearchTerm
+            }))
+        </div>
+    </section>
+}
+else if (!string.IsNullOrEmpty(Model.SearchTerm))
+{
+    <p>Không tìm thấy sản phẩm nào phù hợp với tiêu chí tìm kiếm.</p>
+}

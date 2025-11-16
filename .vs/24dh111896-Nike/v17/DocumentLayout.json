@@ -1,0 +1,814 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\views\\home\\_pvfeatureproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:views\\home\\_pvfeatureproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|24dh111896-Nike||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|c:\\lab5\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\areas\\admin\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\pvproductinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\pvproductinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\pvcreateeditproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\pvcreateeditproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\pvcreateeditcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\pvcreateeditcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\viewmodel\\statisticalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\viewmodel\\statisticalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\views\\home\\_pvnewproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:views\\home\\_pvnewproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\customers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\customers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\customers\\_pvcustomerform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\_pvcustomerform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\customers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\customers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\customers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\viewmodel\\personalmenuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\viewmodel\\personalmenuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\viewmodel\\productsearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\viewmodel\\productsearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\_pvlistproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\_pvlistproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\nikemodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\nikemodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\viewmodel\\customersearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\viewmodel\\customersearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\viewmodel\\homeproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\viewmodel\\homeproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C82CC-7FA0-479C-9C61-923D336C8ACE}|24dh111896-Nike.csproj|c:\\lab5\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\24dh111896-nike\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Web.config",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Web.config",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Web.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T14:01:18.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\Edit.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\Edit.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwDEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T13:47:24.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Views\\Web.config",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Web.config",
+              "RelativeToolTip": "Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T13:26:14.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "24dh111896-Nike",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike.csproj",
+              "RelativeDocumentMoniker": "24dh111896-Nike.csproj",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike.csproj",
+              "RelativeToolTip": "24dh111896-Nike.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-09T13:33:17.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T15:19:20.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:15:17.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\Create.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T15:15:25.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_PVFeatureProduct.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\_PVFeatureProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_PVFeatureProduct.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\_PVFeatureProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\_PVFeatureProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T09:02:51.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T16:25:42.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\Details.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T15:03:11.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\Delete.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T15:03:12.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwEcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T15:07:39.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:14:36.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:15:16.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T15:24:42.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Global.asax",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Global.asax",
+              "RelativeDocumentMoniker": "Global.asax",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Global.asax",
+              "RelativeToolTip": "Global.asax",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000179|",
+              "WhenOpened": "2025-11-09T15:44:28.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:17:52.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:09:32.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_PVNewProduct.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\_PVNewProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_PVNewProduct.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Views\\Home\\_PVNewProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\_PVNewProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T09:05:10.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PersonalMenuVM.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\PersonalMenuVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\PersonalMenuVM.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\PersonalMenuVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\PersonalMenuVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T08:42:03.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T08:39:09.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HomeProductVM.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\HomeProductVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\HomeProductVM.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\HomeProductVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\HomeProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T08:21:33.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_CustomerLayout.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T08:19:25.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StatisticalVM.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\StatisticalVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\StatisticalVM.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\StatisticalVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\StatisticalVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:02:53.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_PVCustomerForm.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\_PVCustomerForm.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Customers\\_PVCustomerForm.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Customers\\_PVCustomerForm.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Customers\\_PVCustomerForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T15:43:17.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CustomerSearchVM.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\CustomerSearchVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\CustomerSearchVM.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\CustomerSearchVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\CustomerSearchVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:12:37.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwD8AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:07:52.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_PVListProduct.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\_PVListProduct.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\_PVListProduct.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\_PVListProduct.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\_PVListProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:57:39.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductSearchVM.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\ProductSearchVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\ProductSearchVM.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\ViewModel\\ProductSearchVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\ProductSearchVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:37:05.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PVProductInfo.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\PVProductInfo.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVProductInfo.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\PVProductInfo.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVProductInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T16:52:59.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T13:47:03.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PVCreateEditProduct.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T13:41:17.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T13:14:45.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:47:18.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T10:36:31.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T10:31:03.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:04:38.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T06:37:13.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwDQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:35:06.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T04:31:35.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PVCreateEditCategory.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T04:18:12.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T04:17:34.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T03:59:56.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T03:38:55.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T03:31:09.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:44:02.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:43:10.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:37:45.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "NikeModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\NikeModel.edmx",
+              "RelativeDocumentMoniker": "Models\\NikeModel.edmx",
+              "ToolTip": "C:\\lab5\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\24dh111896-Nike\\Models\\NikeModel.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\NikeModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-04T03:35:15.031Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

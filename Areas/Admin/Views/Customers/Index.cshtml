@@ -1,0 +1,90 @@
+﻿@model _24dh111896_Nike.Models.ViewModel.CustomerSearchVM
+@using PagedList.Mvc;
+
+@{
+    ViewBag.Title = "Quản lý Khách hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="bg-success">DANH SÁCH KHÁCH HÀNG</h2>
+
+@using (Html.BeginForm("Index", "Customers", FormMethod.Get))
+{
+   
+    <div class="row" style="margin-bottom: 20px;">
+        <div class="col-md-12">
+            <div style="display: flex; gap: 5px; align-items: center;">
+                <div style="flex-grow: 1;">
+                    @Html.TextBoxFor(m => m.SearchTerm, new { @class = "form-control", placeholder = "Tìm kiếm theo tên, email hoặc SĐT" })
+                </div>
+                <button type="submit" class="btn btn-primary" style="flex-shrink: 0;">Tìm kiếm</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row" style="margin-bottom: 10px;">
+        <div class="col-md-12">
+            Sắp xếp theo:
+            @Html.ActionLink("Tên (Z-A)", "Index", new { sortOrder = "name_desc", searchTerm = Model.SearchTerm }, new { @class = "btn btn-link" }) |
+            @Html.ActionLink("Email (A-Z)", "Index", new { sortOrder = "email_asc", searchTerm = Model.SearchTerm }, new { @class = "btn btn-link" }) |
+            @Html.ActionLink("Email (Z-A)", "Index", new { sortOrder = "email_desc", searchTerm = Model.SearchTerm }, new { @class = "btn btn-link" })
+        </div>
+    </div>
+}
+
+@if (Model.Customers != null && Model.Customers.Any())
+{
+    <table class="table table-striped table-bordered">
+        <tr class="bg-info">
+            <th><input type="checkbox" id="selectAll" /></th>
+            <th>Tên Khách hàng</th>
+            <th>Email</th>
+            <th>SĐT</th>
+            <th>Username</th>
+            <th>Địa chỉ</th>
+            <th>Hành động</th>
+        </tr>
+
+        @foreach (var item in Model.Customers)
+        {
+            <tr>
+                <td><input type="checkbox" class="customer-checkbox" value="@item.CustomerID" /></td>
+                <td>@Html.DisplayFor(modelItem => item.CustomerName)</td>
+                <td>@Html.DisplayFor(modelItem => item.CustomerEmail)</td>
+                <td>@Html.DisplayFor(modelItem => item.CustomerPhone)</td>
+                <td>@Html.DisplayFor(modelItem => item.Username)</td>
+                <td>@Html.DisplayFor(modelItem => item.CustomerAddress)</td>
+                <td>
+                    @Html.ActionLink("Sửa", "Edit", new { id = item.CustomerID }, new { @class = "btn btn-primary btn-sm" })
+                    @Html.ActionLink("Chi tiết", "Details", new { id = item.CustomerID }, new { @class = "btn btn-info btn-sm" })
+                    @Html.ActionLink("Xóa", "Delete", new { id = item.CustomerID }, new { @class = "btn btn-danger btn-sm" })
+                </td>
+            </tr>
+        }
+    </table>
+
+    <div style="margin-top: 15px; display: flex; justify-content: space-between;">
+        <div class="left-buttons">
+            <button class="btn btn-default">Chọn tất cả</button>
+            <button class="btn btn-default">Bỏ chọn tất cả</button>
+            <button class="btn btn-default">Xóa các mục chọn</button>
+        </div>
+        <div class="right-buttons">
+            @Html.ActionLink("Nhập thêm", "Create", null, new { @class = "btn btn-info" })
+        </div>
+    </div>
+
+    <div class="pagination-container text-center" style="margin-top: 15px;">
+        @Html.PagedListPager(Model.Customers, page => Url.Action("Index", new
+        {
+            page,
+            searchTerm = Model.SearchTerm,
+            sortOrder = Model.SortOrder
+        }))
+    </div>
+}
+else
+{
+    <p>Không tìm thấy khách hàng nào.</p>
+}

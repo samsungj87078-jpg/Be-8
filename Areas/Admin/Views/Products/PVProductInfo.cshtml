@@ -1,0 +1,43 @@
+﻿@model _24dh111896_Nike.Models.Product
+
+
+<style>
+    .product-detail-img {
+        height: 250px;
+        max-width: 250px;
+        object-fit: contain;
+    }
+
+    .dl-horizontal dt {
+        width: 150px; /* Tối ưu hóa chiều rộng nhãn */
+    }
+</style>
+
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4">
+            <h4 style="font-weight: bold;">Hình ảnh</h4>
+            <img src="@Model.ProductImage" alt="@Model.ProductName" class="product-detail-img" style="border: 1px solid #ddd;" />
+        </div>
+
+       
+        <div class="col-md-8">
+            <dl class="dl-horizontal">
+
+                <dt> Tên sản phẩm </dt>
+                <dd> @Html.DisplayFor(model => model.ProductName)</dd>
+
+                <dt> Mô tả </dt>
+                <dd> @Html.DisplayFor(model => model.ProductDescription)</dd>
+
+                <dt> Đơn giá </dt>
+                <dd> @Html.DisplayFor(model => model.ProductPrice)</dd>
+
+                <dt> Danh mục</dt>
+                <dd> @Html.DisplayFor(model => model.Category.CategoryName)</dd>
+
+            </dl>
+        </div>
+    </div>
+</div>

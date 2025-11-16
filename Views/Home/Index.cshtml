@@ -1,0 +1,49 @@
+﻿@model _24dh111896_Nike.Models.ViewModel.HomeProductVM
+@using PagedList.Mvc;
+
+@{
+    ViewBag.Title = "Trang chủ E-commerce";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+    // Cần thêm link CSS tùy chỉnh cho CustomerHome.css
+}
+
+@* PHẦN BANNER (Code HTML tĩnh) *@
+<section class="container-fluid banner" style="text-align: center; background-color: #f0f0f0; padding: 50px;">
+    <h2>Chào mừng đến trang web E-commerce</h2>
+    <p>Mua sắm trực tuyến với hàng ngàn sản phẩm đa dạng và chất lượng</p>
+    <button class="btn btn-warning">Bắt đầu mua sắm</button>
+</section>
+
+@* PHẦN TÌM KIẾM *@
+<section class="container searchProd" style="margin-top: 30px; text-align: center;">
+    <h3>Tìm kiếm sản phẩm</h3>
+    @using (Html.BeginForm("Index", "Home", FormMethod.Get))
+    {
+        <div class="form-group search-container" style="display: flex; justify-content: center;">
+            @Html.TextBoxFor(m => m.SearchTerm, new { @class = "form-control search-input", placeholder = "Nhập tên, mô tả hoặc chủng loại sản phẩm", style = "width: 500px;" })
+            <button type="submit" class="btn btn-primary search-button">Tìm kiếm</button>
+        </div>
+    }
+</section>
+
+<hr />
+
+@* 1. SẢN PHẨM NỔI BẬT *@
+<section id="featureProd" style="margin-top: 30px; text-align: center;">
+    <h3 style="color: brown;">Sản phẩm nổi bật</h3>
+    @Html.Partial("_PVFeatureProduct", Model)
+</section>
+
+<hr />
+
+@* 2. DANH SÁCH SẢN PHẨM MỚI *@
+<section id="productList" style="margin-top: 30px; text-align: center;">
+    <h3 style="color: brown;">Sản phẩm mới</h3>
+    @Html.Partial("_PVNewProduct", Model)
+</section>
+
+@* Nút Footer (Tiếp tục mua hàng/Contact) *@
+
+@section Scripts {
+    @* Scripts cho slider sản phẩm nổi bật *@
+}

@@ -1,0 +1,161 @@
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\24dh111896-Nike.dll.config
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\24dh111896-Nike.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\24dh111896-Nike.pdb
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csc.exe
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csc.exe.config
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csc.rsp
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csi.exe
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csi.exe.config
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\csi.rsp
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.Managed.Core.targets
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Buffers.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Collections.Immutable.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Memory.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Numerics.Vectors.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Reflection.Metadata.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\vbc.exe
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\vbc.exe.config
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\vbc.rsp
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\VBCSCompiler.exe
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\roslyn\VBCSCompiler.exe.config
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Antlr3.Runtime.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\EntityFramework.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\EntityFramework.SqlServer.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Microsoft.Web.Infrastructure.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Newtonsoft.Json.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\PagedList.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\PagedList.Mvc.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Helpers.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Mvc.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Optimization.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Razor.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.Deployment.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.Razor.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\WebGrease.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\EntityFramework.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\EntityFramework.SqlServer.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\PagedList.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\PagedList.Mvc.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Helpers.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Mvc.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Optimization.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.Razor.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.Deployment.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\System.Web.WebPages.Razor.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Newtonsoft.Json.xml
+D:\baitap wed\baitapwed2\24dh111896-Nike\bin\Antlr3.Runtime.pdb
+D:\baitap wed\baitapwed2\24dh111896-Nike\obj\Debug\24dh111896-Nike.csproj.AssemblyReference.cache
+D:\baitap wed\baitapwed2\24dh111896-Nike\obj\Debug\24dh111896-Nike.csproj.CoreCompileInputs.cache
+D:\baitap wed\baitapwed2\24dh111896-Nike\obj\Debug\24dh1118.0C98F431.Up2Date
+D:\baitap wed\baitapwed2\24dh111896-Nike\obj\Debug\24dh111896-Nike.dll
+D:\baitap wed\baitapwed2\24dh111896-Nike\obj\Debug\24dh111896-Nike.pdb
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\24dh111896-Nike.dll.config
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\24dh111896-Nike.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\24dh111896-Nike.pdb
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csc.exe
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csc.exe.config
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csc.rsp
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csi.exe
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csi.exe.config
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\csi.rsp
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.Managed.Core.targets
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.AppContext.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Buffers.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Collections.Immutable.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Console.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Globalization.Calendars.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.IO.Compression.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.IO.FileSystem.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Memory.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Net.Http.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Net.Sockets.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Numerics.Vectors.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Reflection.Metadata.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.ValueTuple.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Xml.XmlDocument.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Xml.XPath.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\vbc.exe
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\vbc.exe.config
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\vbc.rsp
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\VBCSCompiler.exe
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\roslyn\VBCSCompiler.exe.config
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Antlr3.Runtime.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\EntityFramework.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\EntityFramework.SqlServer.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Microsoft.Web.Infrastructure.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Newtonsoft.Json.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\PagedList.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\PagedList.Mvc.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Helpers.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Mvc.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Optimization.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Razor.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.Deployment.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.Razor.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\WebGrease.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\EntityFramework.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\EntityFramework.SqlServer.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\PagedList.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\PagedList.Mvc.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Helpers.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Mvc.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Optimization.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.Razor.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.Deployment.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\System.Web.WebPages.Razor.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Newtonsoft.Json.xml
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\bin\Antlr3.Runtime.pdb
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\obj\Debug\24dh111896-Nike.csproj.AssemblyReference.cache
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\obj\Debug\24dh111896-Nike.csproj.CoreCompileInputs.cache
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\obj\Debug\24dh1118.0C98F431.Up2Date
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\obj\Debug\24dh111896-Nike.dll
+C:\lab5\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\24dh111896-Nike\obj\Debug\24dh111896-Nike.pdb
